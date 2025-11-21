@@ -1,0 +1,13 @@
+.about {
+    background: #161722;
+    border-radius: 0.5rem;
+}
+
+h3 {
+    font-family: 'Times New Roman', Times, serif;
+}
+b{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(221, 75, 75);
+    font-weight: bold;
+}
